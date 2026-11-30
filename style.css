@@ -1,0 +1,90 @@
+body {
+    font-family: 'Tahoma', Arial, sans-serif;
+    line-height: 1.9;
+    background-color: #e8eef3;
+    color: #2d3748;
+    margin: 0;
+    padding: 20px 12px;
+    transition: background-color 0.4s;
+}
+body > * { max-width: 860px; margin-left: auto; margin-right: auto; }
+main { background: #fff; border-radius: 0 0 12px 12px; padding: 10px 24px 24px; box-shadow: 0 4px 16px rgba(0,0,0,0.08); }
+header {
+    background: #1a365d;
+    color: #fff;
+    padding: 28px 24px 20px;
+    border-radius: 12px 12px 0 0;
+    margin-top: 10px;
+}
+h1 { margin: 0 0 14px; text-align: center; font-size: 1.9em; }
+.student-info {
+    text-align: center;
+    background: rgba(255,255,255,0.12);
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 1.05em;
+}
+h2 {
+    color: #1a365d;
+    margin: 28px 0 6px;
+    padding: 4px 14px 4px 0;
+    border-right: 6px solid #3182ce;
+    font-size: 1.4em;
+}
+h3 { color: #2c5282; margin: 22px 0 8px; }
+p { margin: 0; padding: 8px 0; font-size: 1.05em; text-align: justify; }
+ul { margin: 8px 0; padding: 14px 36px 8px 20px; background: #f7fafc; border: 1px solid #e2e8f0; border-radius: 8px; }
+li { margin-bottom: 10px; }
+h3 { margin: 18px 0 6px; }
+img {
+    display: block;
+    width: 100%;
+    max-width: 860px;
+    height: auto;
+    margin: 18px auto;
+    border-radius: 8px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0;
+}
+th, td { border: 1px solid #d5dde5; padding: 12px; text-align: center; }
+th { background: #3182ce; color: #fff; }
+tr:nth-child(even) td { background: #f3f7fb; }
+code { background: #edf2f7; padding: 2px 6px; border-radius: 4px; direction: ltr; unicode-bidi: embed; }
+a { color: #2b6cb0; text-decoration: none; font-weight: bold; }
+a:hover { text-decoration: underline; }
+.tools-bar {
+    padding: 18px 0;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+button {
+    font-family: inherit;
+    font-size: 1em;
+    background: #3182ce;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+button:hover { background: #2b6cb0; }
+.welcome {
+    background: #e6f4ea;
+    margin: 8px 0;
+    border-radius: 8px;
+    color: #22543d;
+    text-align: center;
+    font-weight: bold;
+    border: 1px solid #b7dfc2;
+}
+.welcome[hidden] { display: none; }
+@media (max-width: 600px) {
+    h1 { font-size: 1.4em; }
+    th, td { padding: 8px; font-size: 0.9em; }
+    p, li { font-size: 1em; }
+}

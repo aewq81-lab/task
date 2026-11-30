@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تقرير لغة CSS - Final Task</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- عنوان التقرير وبيانات الطالبة -->
+    <header>
+<h1>تقرير شامل حول لغة تصميم الويب CSS</h1>
+    <div class="student-info">
+        إعداد الطالبة: <strong>فتحية اشرف عبد الغفار</strong> | الرقم الجامعي: <strong>2504293</strong>
+    </div>
+
+    </header>
+<main>
+<!-- المقدمة -->
+    <h2>1. مقدمة بحث عن ال CSS</h2>
+    <p>تعد لغة <strong>(CSS (Cascading Style Sheets</strong> من أهم اللغات المستخدمة في تصميم وتطوير صفحات الويب، حيث تستخدم في تنسيق صفحات الـ <strong>HTML</strong> والتحكم في مظهرها وشكلها.</p>
+    <p>وتساعد أيضاً في تغيير الألوان والخطوط والخلفيات والأحجام والمسافات وتنظيم العناصر والصور داخل الصفحات، وتصميم الصفحات لتتناسب مع مختلف الأجهزة، وتساعد المبرمج في التحكم بالمظهر الخارجي مثل:</p>
+    <ul>
+        <li>لون الخلفية عن طريق <strong>(background-color)</strong>.</li>
+        <li>حجم الخط عن طريق <strong>(font-size)</strong> ونوعه عن طريق <strong>(font-family)</strong>.</li>
+        <li>المسافة بين العناصر الداخلية عن طريق <strong>(padding)</strong> والخارجية عن طريق <strong>(margin)</strong>.</li>
+        <li>أحجام الصور وطريقة عرضها.</li>
+        <li>طريقة ترتيب النصوص والأقسام داخل الصفحة.</li>
+    </ul>
+
+    <div class="tools-bar">
+<button id="welcomeBtn" type="button">اضغط هنا للترحيب</button>
+<button id="colorBtn" type="button">تغيير لون الخلفية</button>
+<button id="toggleBtn" type="button">إخفاء الجدول</button>
+</div>
+<p id="welcomeMsg" class="welcome" hidden></p>
+
+<!-- عرض الموضوع -->
+    <h2>2. عرض الموضوع</h2>
+    
+    <h3>فوائد لغة ال CSS</h3>
+    <ul>
+        <li><strong>تغيير الألوان:</strong> تساعد على اختيار ألوان النصوص لما يتناسب مع تصميم المواقع ويمكن أيضاً تغيير الخلفيات عن طريق ال <strong>(background-color)</strong>.</li>
+        <li><strong>تنسيق الخطوط:</strong> تتيح التحكم في نوع الخط وحجمه ولونه ودرجة سماكته عن طريق <strong>(font-size)</strong> ولمعرفة نوعه عن طريق <strong>(font-family)</strong>.</li>
+        <li><strong>تنظيم العناصر:</strong> تساعد على ترتيب الصور والنصوص والأزرار بطريقة مناسبة عن طريق <strong>(display)</strong>.</li>
+        <li><strong>تحسين شكل الموقع:</strong> تجعل صفحات الويب أكثر جمالاً وجاذبية للمستخدمين.</li>
+        <li><strong>التصميم المتجاوب:</strong> تساعد على جعل الموقع مناسباً للشاشات المختلفة (تليفون، لابتوب، وشاشات العرض) عن طريق <strong>(@media)</strong>.</li>
+    </ul>
+
+    <h3>طرق إضافة CSS إلى صفحات HTML</h3>
+    <ul>
+        <li><strong>CSS الداخلية (Internal CSS):</strong> تُكتب داخل وسم <code>&lt;style&gt;</code> تُكتب داخل قسم <code>&lt;head&gt;</code> بصفحة HTML.</li>
+        <li><strong>CSS الخارجية (External CSS):</strong> تُكتب في ملف منفصل بامتداد <code>.css</code>، ثم يتم ربطه بصفحة HTML، وتُعد من أفضل الطرق لتنظيم المشروعات الكبيرة.</li>
+        <li><strong>CSS المضمنة (Inline CSS):</strong> تُكتب مباشرة داخل العنصر باستخدام الخاصية <code>style</code>.</li>
+    </ul>
+
+    <!-- إضافة صورة تعبيرية -->
+    <img src="css-image.jpg" alt="صورة توضيحية للغة CSS وتصميم الويب">
+
+    <!-- جدول مقارنة الخصائص المهمة -->
+    <div id="tableSection">
+<h3>أهم خصائص لغة CSS واستخداماتها</h3>
+    <table>
+        <tr>
+            <th>خاصية الـ CSS</th>
+            <th>الوظيفة والوصف الأساسي</th>
+        </tr>
+        <tr>
+            <td><code>color</code></td>
+            <td>لتغيير وتحديد لون النص داخل العناصر.</td>
+        </tr>
+        <tr>
+            <td><code>background-color</code></td>
+            <td>لتغيير لون خلفية العناصر أو الصفحة بالكامل.</td>
+        </tr>
+        <tr>
+            <td><code>font-size</code> / <code>font-family</code></td>
+            <td>لتحديد حجم الخط واختيار نوع الخط المناسب.</td>
+        </tr>
+        <tr>
+            <td><code>padding</code> / <code>margin</code></td>
+            <td>للتحكم في المسافات الداخلية والخارجية حول العناصر.</td>
+        </tr>
+    </table>
+</div>
+
+    <!-- الخاتمة -->
+    <h2>3. الخاتمة</h2>
+    <p>في النهاية، تُعد لغة <strong>CSS</strong> من اللغات الأساسية في مجال تصميم وتطوير مواقع الويب، فهي تساعد على تحويل صفحات HTML البسيطة إلى صفحات منظمة وجذابة، من خلال التحكم في الألوان والخطوط والتنسيقات المختلفة. ولذلك فإن تعلم CSS يمثل خطوة مهمة لكل شخص يرغب في تعلم تصميم المواقع وإنشاء صفحات ويب احترافية وسهلة الاستخدام.</p>
+
+    <!-- المراجع -->
+    <h2>4. المراجع والمصادر</h2>
+    <ul>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">مرجع لغة CSS - موقع MDN Web Docs</a></li>
+        <li><a href="https://www.w3schools.com/css/" target="_blank">دليل تعليم CSS الشامل - موقع W3Schools</a></li>
+        <li>من واقع الدراسة والفهم الأكاديمي لمقرر تصميم وتطوير الويب.</li>
+    </ul>
+
+</main>
+    <script src="script.js"></script>
+</body>
+</html>
